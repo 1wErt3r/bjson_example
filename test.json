@@ -1,0 +1,17 @@
+{
+  "system": "Haiku",
+  "version": 1.0,
+  "architecture": "x86_64",
+  "features": [
+    "modern",
+    "fast",
+    "BeOS-compatible"
+  ],
+  "metadata": {
+    "created": "2024",
+    "maintainer": "Haiku Team",
+    "license": "MIT"
+  },
+  "active": true,
+  "deprecated": null
+}
